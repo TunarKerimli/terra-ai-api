@@ -7,7 +7,15 @@ import odc.stac
 import numpy as np
 from datetime import datetime, timedelta
 import uvicorn
+from fastapi.middleware.cors import CORSMiddleware
 
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 # Sizin mövcud FAO-56 modulunuz
 from fao56 import calculate_et0
 
