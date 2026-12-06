@@ -7,8 +7,11 @@ import odc.stac
 import numpy as np
 from datetime import datetime, timedelta
 import uvicorn
-from fastapi.middleware.cors import CORSMiddleware
 
+# Sizin mövcud FAO-56 modulunuz
+from fao56 import calculate_et0
+
+app = FastAPI(title="Terra AI - Planetary Computer 7-Index Engine")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],

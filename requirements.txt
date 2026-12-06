@@ -8,3 +8,6 @@ geopandas
 rasterio
 pystac-client
 planetary-computer
+odc-stac
+xarray
+rioxarray
